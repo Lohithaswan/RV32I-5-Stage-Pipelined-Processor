@@ -1,0 +1,82 @@
+$date
+	Wed Jun 17 23:30:43 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module if_id_reg_tb $end
+$var wire 32 ! pc_d [31:0] $end
+$var wire 32 " instr_d [31:0] $end
+$var reg 1 # clk $end
+$var reg 32 $ instr_f [31:0] $end
+$var reg 32 % pc_f [31:0] $end
+$var reg 1 & rst $end
+$scope module dut $end
+$var wire 1 # clk $end
+$var wire 32 ' instr_f [31:0] $end
+$var wire 32 ( pc_f [31:0] $end
+$var wire 1 & rst $end
+$var reg 32 ) instr_d [31:0] $end
+$var reg 32 * pc_d [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx *
+bx )
+bx (
+bx '
+1&
+bx %
+bx $
+0#
+bx "
+bx !
+$end
+#5000
+b0 "
+b0 )
+b0 !
+b0 *
+1#
+#10000
+0#
+b10100000000000010010011 $
+b10100000000000010010011 '
+b0 %
+b0 (
+0&
+#15000
+b10100000000000010010011 "
+b10100000000000010010011 )
+1#
+#20000
+0#
+b101000000000000100010011 $
+b101000000000000100010011 '
+b100 %
+b100 (
+#25000
+b101000000000000100010011 "
+b101000000000000100010011 )
+b100 !
+b100 *
+1#
+#30000
+0#
+b1000001000000110110011 $
+b1000001000000110110011 '
+b1000 %
+b1000 (
+#35000
+b1000001000000110110011 "
+b1000001000000110110011 )
+b1000 !
+b1000 *
+1#
+#40000
+0#

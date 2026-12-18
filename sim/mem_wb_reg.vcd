@@ -1,0 +1,101 @@
+$date
+	Thu Jun 18 00:18:46 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mem_wb_reg_tb $end
+$var wire 2 ! result_src_w [1:0] $end
+$var wire 1 " reg_write_w $end
+$var wire 32 # read_data_w [31:0] $end
+$var wire 5 $ rd_w [4:0] $end
+$var wire 32 % alu_result_w [31:0] $end
+$var reg 32 & alu_result_m [31:0] $end
+$var reg 1 ' clk $end
+$var reg 5 ( rd_m [4:0] $end
+$var reg 32 ) read_data_m [31:0] $end
+$var reg 1 * reg_write_m $end
+$var reg 2 + result_src_m [1:0] $end
+$var reg 1 , rst $end
+$scope module dut $end
+$var wire 32 - alu_result_m [31:0] $end
+$var wire 1 ' clk $end
+$var wire 5 . rd_m [4:0] $end
+$var wire 32 / read_data_m [31:0] $end
+$var wire 1 * reg_write_m $end
+$var wire 2 0 result_src_m [1:0] $end
+$var wire 1 , rst $end
+$var reg 32 1 alu_result_w [31:0] $end
+$var reg 5 2 rd_w [4:0] $end
+$var reg 32 3 read_data_w [31:0] $end
+$var reg 1 " reg_write_w $end
+$var reg 2 4 result_src_w [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx 4
+bx 3
+bx 2
+bx 1
+bx 0
+bx /
+bx .
+bx -
+1,
+bx +
+x*
+bx )
+bx (
+0'
+bx &
+bx %
+bx $
+bx #
+x"
+bx !
+$end
+#5000
+b0 $
+b0 2
+b0 #
+b0 3
+b0 %
+b0 1
+b0 !
+b0 4
+0"
+1'
+#10000
+0'
+b101 (
+b101 .
+b111001000 )
+b111001000 /
+b11110 &
+b11110 -
+b1 +
+b1 0
+1*
+0,
+#15000
+b101 $
+b101 2
+b111001000 #
+b111001000 3
+b11110 %
+b11110 1
+b1 !
+b1 4
+1"
+1'
+#20000
+0'
+#25000
+1'
+#30000
+0'

@@ -1,0 +1,42 @@
+$date
+	Wed Jun 17 22:21:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module imm_gen_tb $end
+$var wire 32 ! imm_ext [31:0] $end
+$var reg 32 " instr [31:0] $end
+$scope module dut $end
+$var wire 32 # instr [31:0] $end
+$var wire 7 $ opcode [6:0] $end
+$var reg 32 % imm_ext [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b101 %
+b10011 $
+b10100000000000010010011 #
+b10100000000000010010011 "
+b101 !
+$end
+#10000
+b1000 !
+b1000 %
+b100011 $
+b100010010010000100011 "
+b100010010010000100011 #
+#20000
+b1100011 $
+b1000001000010001100011 "
+b1000001000010001100011 #
+#30000
+b1101111 $
+b100000000000000011101111 "
+b100000000000000011101111 #
+#40000

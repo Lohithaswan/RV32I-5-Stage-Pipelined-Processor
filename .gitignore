@@ -1,0 +1,22 @@
+# Local build directories
+/build/
+/dist/
+
+# Common HDL simulator and synthesis outputs
+*.vvp
+*.o
+*.obj
+*.exe
+*.log
+*.jou
+*.wlf
+*.vcd.tmp
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Icarus Verilog simulation executables
+/sim/*_out

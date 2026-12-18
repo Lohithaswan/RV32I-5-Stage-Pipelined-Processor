@@ -1,0 +1,48 @@
+$date
+	Wed Jun 17 23:14:02 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module result_mux_tb $end
+$var wire 32 ! result [31:0] $end
+$var reg 32 " alu_result [31:0] $end
+$var reg 32 # mem_data [31:0] $end
+$var reg 32 $ pc_plus4 [31:0] $end
+$var reg 2 % result_src [1:0] $end
+$scope module dut $end
+$var wire 32 & alu_result [31:0] $end
+$var wire 32 ' mem_data [31:0] $end
+$var wire 32 ( pc_plus4 [31:0] $end
+$var wire 2 ) result_src [1:0] $end
+$var reg 32 * result [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1101111 *
+b0 )
+b101001101 (
+b11011110 '
+b1101111 &
+b0 %
+b101001101 $
+b11011110 #
+b1101111 "
+b1101111 !
+$end
+#10000
+b11011110 !
+b11011110 *
+b1 %
+b1 )
+#20000
+b101001101 !
+b101001101 *
+b10 %
+b10 )
+#30000

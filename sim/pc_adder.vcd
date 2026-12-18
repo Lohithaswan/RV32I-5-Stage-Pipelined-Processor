@@ -1,0 +1,41 @@
+$date
+	Wed Jun 17 21:51:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module pc_adder_tb $end
+$var wire 32 ! pc_plus4 [31:0] $end
+$var reg 32 " pc [31:0] $end
+$scope module dut $end
+$var wire 32 # pc [31:0] $end
+$var wire 32 $ pc_plus4 [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b100 $
+b0 #
+b0 "
+b100 !
+$end
+#10000
+b1000 !
+b1000 $
+b100 "
+b100 #
+#20000
+b1100 !
+b1100 $
+b1000 "
+b1000 #
+#30000
+b1101000 !
+b1101000 $
+b1100100 "
+b1100100 #
+#40000
